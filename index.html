@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-commerce website</title>
+           <!-- Favicon image link -->
+    <link rel="icon" href="./images/faviconicon.png">
+           <!-- GoogleFont links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+           <!-- FontAwesome link -->
+    <script src="https://kit.fontawesome.com/cdea8cf172.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/style.css">    <!-- link to style.css file -->
+
+
+</head>
+<body>
+
+                 <!-- Navbar  -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">ShoppingZone</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="home">Home</a></li>
+                <li><a href="shop.html" class="shop">Shop</a></li>
+                <li><a href="cart.html" class="cart">Cart</a></li>
+            </ul>
+        <div class="bar-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="res-nav">
+            <ul class="res-links">
+                <li><a href="index.html" class="home">Home</a></li>
+                <li><a href="shop.html" class="shop">Shop</a></li>
+                <li><a href="cart.html" class="cart">Cart</a></li>
+            </ul>
+        </div>
+        </nav>
+    </header>
+    
+
+
+
+                   <!--  Hero Section  -->
+    <section class="hero">
+        <div class="hero-text">
+            <a href="shop.html" class="btn">S</a>
+        </div>
+    </section>
+
+
+
+                    <!-- Categories  -->
+    <section class="categories">
+        <h2>Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">Men</div>
+            <div class="category-card">Women</div>
+            <div class="category-card">Kids</div>
+            <div class="category-card">Accessories</div>
+        </div>
+    </section>
+
+
+
+                     <!--  Featured Products  -->
+    <section class="featured">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="./images/tshirt.png" alt="T-shirt">
+                <h3>Classic T-shirt</h3>
+                <p>$19.99</p>
+                <button onclick="addToCart(1)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/summerdress.png" alt="Summer Dress">
+                <h3>Summer Dress</h3>
+                <p>$29.99</p>
+                <button onclick="addToCart(2)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/shoes.png" alt="Shoes">
+                <h3>Running Shoes</h3>
+                <p>$49.99</p>
+                <button onclick="addToCart(3)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/whitedress.png" alt="tops">
+                <h3>White Top</h3>
+                <p>$29.99</p>
+                <button onclick="addToCart(4)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/stud.png" alt="Accessories">
+                <h3>Stunning Stud</h3>
+                <p>$19.99</p>
+                <button onclick="addToCart(5)">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="./images/silksaree.png" alt="saree">
+                <h3>Silk Saree</h3>
+                <p>$59.99</p>
+                <button onclick="addToCart(6)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+
+
+                  <!--  Footer  -->
+    <footer>
+        <p>&copy; 2025 ShoppingZone. All rights reserved.</p>
+    </footer>
+
+
+
+    <script src="./js/script.js"> 
+
+    </script>
+
+</body>
+</html>

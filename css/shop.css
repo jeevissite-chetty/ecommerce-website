@@ -1,0 +1,162 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+ body {
+    background: #f8f9fa;
+    line-height: 1.6;
+ }
+
+
+
+                                 /*  Navbar Style  */
+header {
+    background-image: url('../images/navbar.png');
+    /* opacity: 0.6; */
+}
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-family: "Merriweather", serif;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style-type: none;
+}
+.nav-links li a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #000;
+    font-family: "Roboto", sans-serif;
+    transition: all 0.3s;
+}
+.home:hover {
+    content: "";
+    color: #be31a9ff;
+}
+.home:hover::before {
+    content: "🏡";
+    font-size: 1.5rem;
+}
+.shop:hover {
+    content: "";
+    color: #be31a9ff;
+}
+.shop:hover::before {
+    content: "📱";
+    font-size: 1.5rem;
+}
+.cart:hover {
+    content: "";    
+    color: #be31a9ff;
+}
+.cart:hover::before {
+    content: "🛒";
+    font-size: 1.5rem;
+    color: red;
+}
+
+        /*  Icon Bar */
+.bar-icon {
+    font-size: 1.5rem;
+    display: none;
+}
+
+.res-nav {
+    background-image: url('../images/navbar.png');
+    display: none;
+    position: absolute;
+    width: 100vw;
+    top: 70.4px;
+    left: 0;
+}
+.res-nav.active {
+    display: block;
+}
+.res-links {
+    list-style-type: none;
+}
+.res-links li a{
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #000;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+    transition: color 0.2s ease;
+}
+
+      /* Media Queries */
+@media only screen and (max-width: 920px) {
+    .nav-links {
+        display: none;
+    }
+    .bar-icon {
+        display: block;
+    }
+    .res-nav {
+        display: none;
+    }
+    .res-nav.active {
+        display: block;
+    }
+}
+
+
+
+                  /*  Shop Section */
+.shop {
+    text-align: center;
+    padding: 2rem;
+}
+.filters {
+    margin: 1rem 0;
+    display: flex;
+    justify-content: right;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.filters input, .filters select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1.2rem;
+}
+
+
+                   /* Product-grid */
+.product-grid {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+
+                   /* Footer */
+footer {
+    text-align: center;
+    margin-top: 1rem;
+    padding: 2rem;
+    background: #222;
+    color: #fff;
+    font-family: "Merriweather", serif;  
+}
+

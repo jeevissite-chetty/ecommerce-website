@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop e-commerce website</title>
+           <!-- Favicon image link -->
+    <link rel="icon" href="./images/faviconicon.png">
+           <!-- GoogleFont links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+           <!-- FontAwesome link -->
+    <script src="https://kit.fontawesome.com/cdea8cf172.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/shop.css">    <!-- link to style.css file -->
+</head>
+
+<body>
+
+                 <!-- Navbar  -->
+<header>
+    <nav class="navbar">
+        <div class="logo">ShoppingZone</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="home">Home</a></li>
+                <li><a href="shop.html" class="shop">Shop</a></li>
+                <li><a href="cart.html" class="cart">Cart</a></li>
+            </ul>
+        <div class="bar-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <div class="res-nav">
+            <ul class="res-links">
+                <li><a href="index.html" class="home">Home</a></li>
+                <li><a href="shop.html" class="shop">Shop</a></li>
+                <li><a href="cart.html" class="cart">Cart</a></li>
+            </ul>
+        </div>
+        </nav>
+    </header>
+
+
+
+                <!--  Shop Section -->
+<section class="shop">
+    <h1>Our Products</h1>
+
+    <!--  Filters  -->
+    <div class="filters">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="men">Men</option>
+            <option value="women">Women</option>
+            <option value="kids">Kids</option>
+            <option value="accessories">Accessories</option>
+        </select>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="productList">
+        <!-- Products will be inserted by JS -->
+    </div>
+
+</section>
+
+
+                  <!--  Footer  -->
+    <footer>
+        <p>&copy; 2025 ShoppingZone. All rights reserved.</p>
+    </footer>
+
+    <script src="./js/shop.js"></script>
+</body>
+</html>
